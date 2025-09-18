@@ -1,0 +1,68 @@
+.actionButton {
+    background-color:#00bebe;
+    display:inline-block;
+    cursor:pointer;
+    color:#ffffff;
+    font-family:Arial;
+    font-size:100%;
+    padding:8px 17px;
+    text-decoration:none;
+    border: none;
+    margin: 5px;
+}
+.actionButton:hover {
+    background-color:#00dede;
+}
+.actionButton:active {
+    position:relative;
+    top:1px;
+}
+
+#buttonContainer{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10vh;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+.dice{
+    width: 25%;
+    aspect-ratio: 1;
+    border: 5px black solid;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 100%
+}
+#dicecontainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 80vw;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.subcontainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    width: 40%;
+}
+button{
+    width: 50vw;
+    aspect-ratio: 3;
+}
